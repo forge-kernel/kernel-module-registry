@@ -2360,7 +2360,7 @@
         }
     },
     "forge-sql-orm": {
-        "latest": "0.6.14",
+        "latest": "0.6.16",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-sql-orm",
@@ -2511,6 +2511,16 @@
                 "description": "Version 0.6.14 of forge-sql-orm",
                 "url": "forge-sql-orm/0.6.14",
                 "integrity": "bd6812502e263b9326c579864453528f212c640e0811aa1f6de87d3404ffcf33"
+            },
+            "0.6.15": {
+                "description": "Version 0.6.15 of forge-sql-orm",
+                "url": "forge-sql-orm/0.6.15",
+                "integrity": "2a854e598dad15382e7ab0eb18034d5254dce684d250fdd54fcc77ce4d262351"
+            },
+            "0.6.16": {
+                "description": "Version 0.6.16 of forge-sql-orm",
+                "url": "forge-sql-orm/0.6.16",
+                "integrity": "a1f824b2914d33cbd7551777e89b7c774bee6b9c6dbd6203bb1825694a27ed70"
             }
         }
     },
