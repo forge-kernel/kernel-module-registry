@@ -3130,7 +3130,7 @@
         }
     },
     "forge-view": {
-        "latest": "0.1.11",
+        "latest": "0.1.12",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-view",
@@ -3191,6 +3191,11 @@
                 "description": "Version 0.1.11 of forge-view",
                 "url": "forge-view/0.1.11",
                 "integrity": "977fd32dbc21d7f80159886677a7de65c8ae822414f692ddcb63ad6b89345d5d"
+            },
+            "0.1.12": {
+                "description": "Version 0.1.12 of forge-view",
+                "url": "forge-view/0.1.12",
+                "integrity": "8b79c92cc8dec1d4561b3214525f19cee98e6f3b7ab0c776efa5b9b43bbb894e"
             }
         }
     },
