@@ -2115,7 +2115,7 @@
         }
     },
     "forge-database-sql": {
-        "latest": "0.9.29",
+        "latest": "0.9.30",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-database-sql",
@@ -2346,6 +2346,11 @@
                 "description": "Version 0.9.29 of forge-database-sql",
                 "url": "forge-database-sql/0.9.29",
                 "integrity": "3968220c45f519c1024d692b8e0e057d8b784010d415d0654928788cc4aa20ea"
+            },
+            "0.9.30": {
+                "description": "Version 0.9.30 of forge-database-sql",
+                "url": "forge-database-sql/0.9.30",
+                "integrity": "6f754677098f621786515368e32fd2c38210136d892195da4144635a499d314b"
             }
         }
     },
