@@ -1400,7 +1400,7 @@
         }
     },
     "forge-wire": {
-        "latest": "2.7.15",
+        "latest": "2.8.0",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-wire",
@@ -1636,6 +1636,11 @@
                 "description": "Version 2.7.15 of forge-wire",
                 "url": "forge-wire/2.7.15",
                 "integrity": "075e82343a2fb422c1a11c956c32074c017dd9dd96a998f4d67e99357028f7eb"
+            },
+            "2.8.0": {
+                "description": "Version 2.8.0 of forge-wire",
+                "url": "forge-wire/2.8.0",
+                "integrity": "1f8d5e14ff330ee539bf6f3060cbfda45edf8006c55d56caccf43afeca758401"
             }
         }
     },
