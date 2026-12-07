@@ -1,6 +1,6 @@
 {
     "forge-package-manager": {
-        "latest": "3.3.32",
+        "latest": "3.3.33",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-package-manager",
@@ -251,6 +251,11 @@
                 "description": "Version 3.3.32 of forge-package-manager",
                 "url": "forge-package-manager/3.3.32",
                 "integrity": "0e3f9e0f1484e3b7b5dc9d69fc28a6412293a9134d706a50b0e4c03b3ec1f87c"
+            },
+            "3.3.33": {
+                "description": "Version 3.3.33 of forge-package-manager",
+                "url": "forge-package-manager/3.3.33",
+                "integrity": "723a1048f4925eafb4ba352685c6842d488891cf417b88d29457f73a1bd7a3ad"
             }
         }
     },
