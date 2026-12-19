@@ -795,7 +795,7 @@
         }
     },
     "forge-hub": {
-        "latest": "2.5.14",
+        "latest": "2.5.15",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-hub",
@@ -911,6 +911,11 @@
                 "description": "Version 2.5.14 of forge-hub",
                 "url": "forge-hub/2.5.14",
                 "integrity": "0b9f84b0b8a5be5100dbdd58145517bf90a085434387a304b5cbe18ba3a0a481"
+            },
+            "2.5.15": {
+                "description": "Version 2.5.15 of forge-hub",
+                "url": "forge-hub/2.5.15",
+                "integrity": "46003a91e3233abf6e16bee8908e9f3e0e0fce635cac6c385fb20e7ec32ad53c"
             }
         }
     },
