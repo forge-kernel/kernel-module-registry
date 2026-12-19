@@ -3463,5 +3463,15 @@
                 "integrity": "c4f46bc9aa4b77d13a6df7b5354d1e22f9012abe88cff4fc20f5328f3f466eb8"
             }
         }
+    },
+    "forge-database-s-q-l": {
+        "latest": "0.10.0",
+        "versions": {
+            "0.10.0": {
+                "description": "Version 0.10.0 of forge-database-s-q-l",
+                "url": "forge-database-s-q-l/0.10.0",
+                "integrity": "e74fc732a52517f015c63daf2e3ec0de9934022341d39cc52167787b405fdd8a"
+            }
+        }
     }
 }
