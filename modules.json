@@ -3530,7 +3530,7 @@
         }
     },
     "forge-database-s-q-l": {
-        "latest": "0.10.1",
+        "latest": "0.10.2",
         "versions": {
             "0.10.0": {
                 "description": "Version 0.10.0 of forge-database-s-q-l",
@@ -3541,6 +3541,11 @@
                 "description": "Version 0.10.1 of forge-database-s-q-l",
                 "url": "forge-database-s-q-l/0.10.1",
                 "integrity": "645606410664f5823c11ce25c23a1372f7d10c17e4ec630e09d88c3968a2ae3b"
+            },
+            "0.10.2": {
+                "description": "Version 0.10.2 of forge-database-s-q-l",
+                "url": "forge-database-s-q-l/0.10.2",
+                "integrity": "9ba1365831d54e431716a24ff599b14ab06997c8076588beabb000889eb39001"
             }
         }
     }
