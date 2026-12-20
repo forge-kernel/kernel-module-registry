@@ -3060,7 +3060,7 @@
         }
     },
     "forge-router": {
-        "latest": "1.0.41",
+        "latest": "1.0.42",
         "versions": {
             "1.0.0": {
                 "description": "Version 1.0.0 of forge-router",
@@ -3271,6 +3271,11 @@
                 "description": "Version 1.0.41 of forge-router",
                 "url": "forge-router/1.0.41",
                 "integrity": "413f6588fc91a41e53878e5a7705d12d8d9f64b9a9ab88db5a4950aa7b0942f0"
+            },
+            "1.0.42": {
+                "description": "Version 1.0.42 of forge-router",
+                "url": "forge-router/1.0.42",
+                "integrity": "fb02959aa39bc8194a463e2514d06336dcf5c96ed308bed9ecfa69bc4d38dfcf"
             }
         }
     },
