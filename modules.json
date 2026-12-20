@@ -2580,7 +2580,7 @@
         }
     },
     "forge-deployment": {
-        "latest": "2.5.9",
+        "latest": "2.5.10",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-deployment",
@@ -2701,6 +2701,11 @@
                 "description": "Version 2.5.9 of forge-deployment",
                 "url": "forge-deployment/2.5.9",
                 "integrity": "6b01162706f2d54e532b5d624337595056f90309aeda29853e9a571aa614f09f"
+            },
+            "2.5.10": {
+                "description": "Version 2.5.10 of forge-deployment",
+                "url": "forge-deployment/2.5.10",
+                "integrity": "d67ad813100cafde6bb82f6a23452b2c0f8745851886c0004f028ec4e8b63d10"
             }
         }
     },
