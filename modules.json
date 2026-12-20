@@ -1285,7 +1285,7 @@
         }
     },
     "forge-events": {
-        "latest": "1.7.1",
+        "latest": "1.7.2",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-events",
@@ -1446,6 +1446,11 @@
                 "description": "Version 1.7.1 of forge-events",
                 "url": "forge-events/1.7.1",
                 "integrity": "c2ad2fe0284a65a40e66124ebaa5e84edd00050f06283789c30ac60a60d65d71"
+            },
+            "1.7.2": {
+                "description": "Version 1.7.2 of forge-events",
+                "url": "forge-events/1.7.2",
+                "integrity": "43b339e324ab29b5465869caedae04012dde09f41357be628b93929e455fac75"
             }
         }
     },
