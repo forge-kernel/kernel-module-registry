@@ -1210,7 +1210,7 @@
         }
     },
     "forge-testing": {
-        "latest": "0.4.10",
+        "latest": "0.4.11",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-testing",
@@ -1301,6 +1301,11 @@
                 "description": "Version 0.4.10 of forge-testing",
                 "url": "forge-testing/0.4.10",
                 "integrity": "16906afbe68b539e4a63757d60aa0d8eb1bf8c1229b7fe409a3504d86a835882"
+            },
+            "0.4.11": {
+                "description": "Version 0.4.11 of forge-testing",
+                "url": "forge-testing/0.4.11",
+                "integrity": "f8ba47255fc396fc67cbf974d065390918f52211bd78111543e433a694a41778"
             }
         }
     },
