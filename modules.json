@@ -3380,7 +3380,7 @@
         }
     },
     "forge-admin-console": {
-        "latest": "0.1.4",
+        "latest": "0.1.5",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-admin-console",
@@ -3406,6 +3406,11 @@
                 "description": "Version 0.1.4 of forge-admin-console",
                 "url": "forge-admin-console/0.1.4",
                 "integrity": "ad18ab5804dcac1299c66059e07e87208b00f57a98a3ad5efa6cc29eaa987fb0"
+            },
+            "0.1.5": {
+                "description": "Version 0.1.5 of forge-admin-console",
+                "url": "forge-admin-console/0.1.5",
+                "integrity": "9fc4374b6df4056d8c15f0678f982d683f3a2808ee24cf1187061629faa76735"
             }
         }
     },
