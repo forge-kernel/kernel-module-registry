@@ -590,7 +590,7 @@
         }
     },
     "forge-error-handler": {
-        "latest": "1.2.14",
+        "latest": "1.2.15",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-error-handler",
@@ -691,6 +691,11 @@
                 "description": "Version 1.2.14 of forge-error-handler",
                 "url": "forge-error-handler/1.2.14",
                 "integrity": "417ae6599540287262ff93d333fa9bf3c598b217ecf2b95256825e367cc9764e"
+            },
+            "1.2.15": {
+                "description": "Version 1.2.15 of forge-error-handler",
+                "url": "forge-error-handler/1.2.15",
+                "integrity": "35fa85665db27413391c6651bfa8c09adcf4ed01b4da0132bb539be9ce44cefc"
             }
         }
     },
