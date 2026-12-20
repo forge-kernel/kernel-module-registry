@@ -3010,7 +3010,7 @@
         }
     },
     "forge-billing": {
-        "latest": "0.2.12",
+        "latest": "0.2.13",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-billing",
@@ -3081,6 +3081,11 @@
                 "description": "Version 0.2.12 of forge-billing",
                 "url": "forge-billing/0.2.12",
                 "integrity": "94753ea2b5c55afed78bca31c9f821db1ad34c94e6fd587038d39caeaab7bbba"
+            },
+            "0.2.13": {
+                "description": "Version 0.2.13 of forge-billing",
+                "url": "forge-billing/0.2.13",
+                "integrity": "9eb5d99ae4f57eca97d87633ce5fd263f48aabcac0cf34f60bc48774c45011d1"
             }
         }
     },
