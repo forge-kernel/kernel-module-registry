@@ -3605,7 +3605,7 @@
         }
     },
     "forge-sprinkle": {
-        "latest": "0.1.1",
+        "latest": "0.1.2",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-sprinkle",
@@ -3616,6 +3616,11 @@
                 "description": "Version 0.1.1 of forge-sprinkle",
                 "url": "forge-sprinkle/0.1.1",
                 "integrity": "fefe76a01556aafa501b5d59f7278bcf253b82d5a61e378b8b7b91f2c8d53661"
+            },
+            "0.1.2": {
+                "description": "Version 0.1.2 of forge-sprinkle",
+                "url": "forge-sprinkle/0.1.2",
+                "integrity": "92fc67e324303ee572974c35d70171e03a1b02308b10000d834588fa9d490805"
             }
         }
     },
