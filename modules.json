@@ -3575,7 +3575,7 @@
         }
     },
     "forge-templates": {
-        "latest": "0.1.2",
+        "latest": "0.1.3",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-templates",
@@ -3591,6 +3591,11 @@
                 "description": "Version 0.1.2 of forge-templates",
                 "url": "forge-templates/0.1.2",
                 "integrity": "059a204d589f252e28d3b5a57bbae279fbb84fc0b8749adc90d4269b21b8a811"
+            },
+            "0.1.3": {
+                "description": "Version 0.1.3 of forge-templates",
+                "url": "forge-templates/0.1.3",
+                "integrity": "8343a1c94d16b10db0e01c7fe4a6960b7a59c17611e45f346ba4e3df177340e3"
             }
         }
     },
