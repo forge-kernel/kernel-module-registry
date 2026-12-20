@@ -350,7 +350,7 @@
         }
     },
     "forge-auth": {
-        "latest": "2.0.18",
+        "latest": "2.0.19",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-auth",
@@ -581,6 +581,11 @@
                 "description": "Version 2.0.18 of forge-auth",
                 "url": "forge-auth/2.0.18",
                 "integrity": "2eb277955c1452c98603f5b49fc1d8f3be9e7ece042071665e195753969b4b92"
+            },
+            "2.0.19": {
+                "description": "Version 2.0.19 of forge-auth",
+                "url": "forge-auth/2.0.19",
+                "integrity": "6b2cea1c04a04682499163f4f17109b54acd28aca0ba504f19b1d5662dd4f3b3"
             }
         }
     },
