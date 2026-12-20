@@ -935,7 +935,7 @@
         }
     },
     "forge-notification": {
-        "latest": "1.0.3",
+        "latest": "1.0.4",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-notification",
@@ -1006,6 +1006,11 @@
                 "description": "Version 1.0.3 of forge-notification",
                 "url": "forge-notification/1.0.3",
                 "integrity": "2a791f71f1cb5a1a93b9feeb694801cb5baea9eddbbfe86b5bbc94f57c503726"
+            },
+            "1.0.4": {
+                "description": "Version 1.0.4 of forge-notification",
+                "url": "forge-notification/1.0.4",
+                "integrity": "3e7fd5ff019ba4d451bd9d5f02eae61bff5fb09605c2eafeef80bca14ebc7374"
             }
         }
     },
