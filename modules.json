@@ -2950,7 +2950,7 @@
         }
     },
     "forge-saas": {
-        "latest": "0.1.11",
+        "latest": "0.1.12",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-saas",
@@ -3011,6 +3011,11 @@
                 "description": "Version 0.1.11 of forge-saas",
                 "url": "forge-saas/0.1.11",
                 "integrity": "a25e3d4490f604bbb973cb6f021a1867164d14b6a5ce7541c995f94cce2977dc"
+            },
+            "0.1.12": {
+                "description": "Version 0.1.12 of forge-saas",
+                "url": "forge-saas/0.1.12",
+                "integrity": "4865f6d725be1d2ab67497e120f13d288f0e6ad578fe06ebaf939ab06bd12fb5"
             }
         }
     },
