@@ -3490,7 +3490,7 @@
         }
     },
     "app-auth": {
-        "latest": "0.1.7",
+        "latest": "0.1.8",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of app-auth",
@@ -3531,6 +3531,11 @@
                 "description": "Version 0.1.7 of app-auth",
                 "url": "app-auth/0.1.7",
                 "integrity": "08b035c9741c602d1e0edbfeeec2f0cd807e61e2bfdb1b1784f17b079645fb71"
+            },
+            "0.1.8": {
+                "description": "Version 0.1.8 of app-auth",
+                "url": "app-auth/0.1.8",
+                "integrity": "86b1def5edc03ad4a38f75ffc854fa159bb1fc2e90ad06cafc49d5e30d02bfb4"
             }
         }
     },
