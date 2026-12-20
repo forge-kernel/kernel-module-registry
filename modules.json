@@ -710,7 +710,7 @@
         }
     },
     "forge-storage": {
-        "latest": "1.3.8",
+        "latest": "1.3.9",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-storage",
@@ -781,6 +781,11 @@
                 "description": "Version 1.3.8 of forge-storage",
                 "url": "forge-storage/1.3.8",
                 "integrity": "ddc3617bc22ce4f3029098a29e84f014c583274984efac1ff052f8dd580cd88e"
+            },
+            "1.3.9": {
+                "description": "Version 1.3.9 of forge-storage",
+                "url": "forge-storage/1.3.9",
+                "integrity": "40ded61e6fc8c121995ce886db53a47196bf0edf2b01f479f7173bcd823a3938"
             }
         }
     },
