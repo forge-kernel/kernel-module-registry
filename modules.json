@@ -2700,7 +2700,7 @@
         }
     },
     "forge-components": {
-        "latest": "0.3.9",
+        "latest": "0.3.10",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-components",
@@ -2766,6 +2766,11 @@
                 "description": "Version 0.3.9 of forge-components",
                 "url": "forge-components/0.3.9",
                 "integrity": "084dc1b1af21453e4e0d0d474dd50882be2318b7c88ec92c717682b81679c7aa"
+            },
+            "0.3.10": {
+                "description": "Version 0.3.10 of forge-components",
+                "url": "forge-components/0.3.10",
+                "integrity": "11f6b73b4192b077d89d03fc66f3804aa03869b15f0cae1986ace51ef34199da"
             }
         }
     },
