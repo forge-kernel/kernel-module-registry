@@ -2800,7 +2800,7 @@
         }
     },
     "forge-mark-down": {
-        "latest": "0.1.4",
+        "latest": "0.1.5",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-mark-down",
@@ -2826,6 +2826,11 @@
                 "description": "Version 0.1.4 of forge-mark-down",
                 "url": "forge-mark-down/0.1.4",
                 "integrity": "5812507c4d24df992e1ad70b8c027e15b78873093bbcb87a818be8e7b2cc68e3"
+            },
+            "0.1.5": {
+                "description": "Version 0.1.5 of forge-mark-down",
+                "url": "forge-mark-down/0.1.5",
+                "integrity": "d92ef07e4057ba774cf01feec217d42b869a4874fedd12744c03bf7da60c3374"
             }
         }
     },
