@@ -260,7 +260,7 @@
         }
     },
     "forge-logger": {
-        "latest": "0.5.10",
+        "latest": "0.5.11",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-logger",
@@ -346,6 +346,11 @@
                 "description": "Version 0.5.10 of forge-logger",
                 "url": "forge-logger/0.5.10",
                 "integrity": "a703549e34aeef63f3dfda80e7d2f15b517cbd1a5d93f72030d885bd02d33bf3"
+            },
+            "0.5.11": {
+                "description": "Version 0.5.11 of forge-logger",
+                "url": "forge-logger/0.5.11",
+                "integrity": "7e8f2b130b39c15023b97c53d590afdd50eaf8c1cd26a86f906dce52defd02d8"
             }
         }
     },
