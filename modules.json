@@ -3580,12 +3580,17 @@
         }
     },
     "forge-sockets": {
-        "latest": "0.1.0",
+        "latest": "0.1.1",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-sockets",
                 "url": "forge-sockets/0.1.0",
                 "integrity": "c4f46bc9aa4b77d13a6df7b5354d1e22f9012abe88cff4fc20f5328f3f466eb8"
+            },
+            "0.1.1": {
+                "description": "Version 0.1.1 of forge-sockets",
+                "url": "forge-sockets/0.1.1",
+                "integrity": "ad3b8d32fba13262440e8590b0a283fd89b19ea9bfde3910350c13b17eebde18"
             }
         }
     },
