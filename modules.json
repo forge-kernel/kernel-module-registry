@@ -1970,7 +1970,7 @@
         }
     },
     "forge-multi-tenant": {
-        "latest": "0.4.11",
+        "latest": "0.4.12",
         "versions": {
             "0.1.1": {
                 "description": "Version 0.1.1 of forge-multi-tenant",
@@ -2161,6 +2161,11 @@
                 "description": "Version 0.4.11 of forge-multi-tenant",
                 "url": "forge-multi-tenant/0.4.11",
                 "integrity": "0955442d28105ccc79d60ee27daa65a238242d5a156db3f4f888ed149f004ced"
+            },
+            "0.4.12": {
+                "description": "Version 0.4.12 of forge-multi-tenant",
+                "url": "forge-multi-tenant/0.4.12",
+                "integrity": "1d6807e75a4b576388c1e0915c69e7fe0e7c124a15e0ddba1cdbcdab3b0bcaf1"
             }
         }
     },
