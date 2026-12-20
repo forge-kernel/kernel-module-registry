@@ -3470,7 +3470,7 @@
         }
     },
     "forge-landing": {
-        "latest": "0.1.4",
+        "latest": "0.1.5",
         "versions": {
             "0.1.0": {
                 "description": "Version 0.1.0 of forge-landing",
@@ -3496,6 +3496,11 @@
                 "description": "Version 0.1.4 of forge-landing",
                 "url": "forge-landing/0.1.4",
                 "integrity": "6627887ad41579db46aa97f5e0e80532fd06d2a9f9e4a99eab77dcdd37e84d70"
+            },
+            "0.1.5": {
+                "description": "Version 0.1.5 of forge-landing",
+                "url": "forge-landing/0.1.5",
+                "integrity": "b1d8fa7f817db25b998292b19dc413e0dea1b65058cb041e40d6389a26a5eef1"
             }
         }
     },
